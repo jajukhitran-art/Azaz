@@ -1,0 +1,6 @@
+{
+  "name": "K-Drama World",
+  "description": "Discover new K-Dramas, explore stories, cast, episodes, and official streaming platforms, manage your watchlist, set episode reminders, and save offline episode packs in multiple qualities and audio varieties.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
